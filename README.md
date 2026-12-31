@@ -121,3 +121,7 @@ Senior Azure Cloud Architect & DevSecOps Platform Engineer
 
 ## 📄 License
 This project is open-source under the [MIT License](LICENSE).
+
+## Operations & Runbook
+
+See [docs/RUNBOOK.md](docs/RUNBOOK.md) for deployment, validation, and troubleshooting procedures.
